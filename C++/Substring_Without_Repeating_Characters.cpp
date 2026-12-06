@@ -19,10 +19,10 @@ public:
                 left = charIndex[currentChar] + 1;
             }
             
-            // Update the character's latest position
+        
             charIndex[currentChar] = right;
             
-            // Update max length
+
             maxLength = max(maxLength, right - left + 1);
         }
         
